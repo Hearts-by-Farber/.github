@@ -11,13 +11,12 @@ Classic trick-taking card game. Free, fair, no ads.
 - [Mail.ru](https://my.mail.ru/apps/792334)
 
 ## Mobile
-- Apple App Store TODO
-- Google Play TODO
-- Huawei App Gallery TODO
-- Rustore TODO
+- [Apple App Store](https://apps.apple.com/us/app/hearts-by-farber/id6832352972)
+- [Google Play](https://play.google.com/store/apps/details?id=de.byfarber.hearts)
+- [Huawei App Gallery](https://appgallery.huawei.com/#/app/C119392993)
+- [Rustore](https://www.rustore.ru/catalog/app/de.byfarber.hearts)
 
 ## Legal
 - [Privacy Policy](https://afarber.de/hearts/privacy)
 - [Terms of Service](https://afarber.de/hearts/tos)
 - [Support](https://afarber.de/hearts/support)
-  
